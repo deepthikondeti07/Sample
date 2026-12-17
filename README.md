@@ -1,1 +1,1 @@
-# Sample
+coding solutions
